@@ -1,0 +1,5 @@
+{
+  "name": "Battery Test Professional Analyzer",
+  "description": "A high-performance web tool for analyzing battery discharge tests. Upload CSV or Excel files to visualize voltage vs. capacity curves and export processed data back to Excel.",
+  "requestFramePermissions": []
+}
